@@ -2,6 +2,7 @@ package org.mind.clientApplication;
 
 import org.mind.bean.Company;
 import org.mind.bean.Employee;
+import org.mind.bean.Person;
 import org.mind.configuration.TestConfig;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import org.springframework.context.annotation.ComponentScan;
@@ -25,8 +26,14 @@ public class ClientApplication {
 */        
         
 //        this is Autowired i.e. object dependency 
-        
+/*   
         Company company = (Company)context.getBean("company");
         company.showEmployee();
+*/
+        
+//        This code for Qualifier Annotatin
+        
+        Person person = (Person)context.getBean("person");
+        person.travel();
     }
 }
