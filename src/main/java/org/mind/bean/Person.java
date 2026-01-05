@@ -8,7 +8,7 @@ import org.springframework.stereotype.Component;
 public class Person {
 
 	@Autowired  // eka class madhe dusrya class cha object use kara y cha asla tar he use kar to
-	@Qualifier("car")	// here we specify which class object should be call when we have multiple child classes of same parent class 
+//	@Qualifier("car")	// here we specify which class object should be call when we have multiple child classes of same parent class 
 	private Vehicle vehicle;
 	
 	public void travel() {
