@@ -18,28 +18,28 @@ public class ClientApplication {
  */  	
         AnnotationConfigApplicationContext context =
                 new AnnotationConfigApplicationContext(TestConfig.class);
-
+//      --------------------------------------------------------------------------------
 /* this is of Setter injection Dependency
         Employee e = context.getBean(Employee.class);
         System.out.println(e.getId() + "\t\t" + e.getName());
 
         context.close();
 */        
-        
+//      --------------------------------------------------------------------------------
 //        this is Autowired i.e. object dependency 
 /*   
         Company company = (Company)context.getBean("company");
         company.showEmployee();
 */
-        
+//      --------------------------------------------------------------------------------
 //        This code for Qualifier Annotatin
 //        Person person = (Person)context.getBean("person");
 //        person.travel();
-        
+//      --------------------------------------------------------------------------------
 //        this is for @Primary Annotation 
 //        Person person = (Person)context.getBean("person");
 //        person.travel();
-        
+//        --------------------------------------------------------------------------------
 //         this is for @Scope Annotation [default scope the bean is singleton means no matter 
 //        how many time you call getBean() method , class creates it's only  one object bean 
 //        per container and ]
